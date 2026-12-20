@@ -127,7 +127,10 @@ Building up projects and sharpening skills every day
 
 <h2 align="center">🐍 Watch My Contributions Come Alive</h2>
 <p align="center">
-  <img src="https://github.com/YASHWANTHIGA-G/YASHWANTHIGA-G/blob/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YASHWANTHIGA-G/YASHWANTHIGA-G/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/YASHWANTHIGA-G/YASHWANTHIGA-G/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
