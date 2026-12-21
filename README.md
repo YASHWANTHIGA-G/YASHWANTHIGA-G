@@ -77,6 +77,16 @@ Hey there! I'm **Yash**, a passionate **Developer** and **Problem Solver** from 
 
 ---
 
+## 🧩 LeetCode Stats
+
+<p align="center">
+  <a href="https://leetcode.com/u/yashwanthiga/">
+    <img src="https://leetcard.jacoblin.cool/yashwanthiga?theme=dark&ext=heatmap" alt="LeetCode Stats" />
+  </a>
+</p>
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
