@@ -126,6 +126,14 @@ Hey there! I'm **Yash**, a passionate **Developer** and **Problem Solver** from 
 
 ---
 
+## 🏙️ 3D Contribution Map
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YASHWANTHIGA-G/YASHWANTHIGA-G/main/profile-3d-contrib/profile-green-animate.svg" alt="3D Contribution Graph" />
+</p>
+
+---
+
 <h2 align="center">🐍 Watch My Contributions Come Alive</h2>
 <p align="center">
   <picture>
