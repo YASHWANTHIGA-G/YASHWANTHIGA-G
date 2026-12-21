@@ -1,127 +1,106 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=35&pause=1000&color=2563EB&center=true&vCenter=true&width=900&lines=🌸+Welcome+to+My+Space+💻✨)](https://git.io/typing-svg)
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<!-- ===================== HEADER BANNER ===================== -->
+<div align="center">
 
-## 🌟About Me
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=240&section=header&text=Hi%2C%20I'm%20Yash&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Tech%20Girl%20%7C%20Developer%20%7C%20Problem%20Solver&descSize=20&descAlignY=58" width="100%" alt="Banner" />
 
-<table>
-<tr>
-<td width="120">
-<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="100" alt="Tech Girl Coding GIF" />
-</td>
-<td>
-<span style="font-family: 'Trebuchet MS', sans-serif; font-weight: bold;">
-👋 Hi all, this is Yash —  
-a tech girl who loves to code 💻✨  
-Building up projects and sharpening skills every day
-</span>
-</td>
-</tr>
-</table>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=900&lines=🌸+Welcome+to+my+space!;💻+I+love+to+code+and+build+things;🚀+Sharpening+my+skills+every+day;✨+Let's+build+something+awesome)](https://git.io/typing-svg)
+
+<p>
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-2563EB?style=for-the-badge&logo=target&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Always%20Learning-22c55e?style=for-the-badge" />
+</p>
+
+</div>
 
 ---
 
-## 🛠️Skills & Tools
+## 🌟 About Me
 
-<table align="center">
-<tr>
-<td align="center" width="98">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" />
-<br>HTML5
-</td>
-<td align="center" width="98">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
-<br>CSS3
-</td>
-<td align="center" width="98">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
-<br>JavaScript
-</td>
-<td align="center" width="98">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++" />
-<br>C++
-</td>
-<td align="center" width="98">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="48" height="48" alt="Python" />
-<br>Python
-</td>
-<td align="center" width="98">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="48" height="48" alt="Java" />
-<br>Java
-</td>
-<td align="center" width="98">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="48" height="48" alt="Linux" />
-<br>Linux
-</td>
-<td align="center" width="98">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" />
-<br>VS Code
-</td>
-<td align="center" width="98">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/anaconda/anaconda-original.svg" width="48" height="48" alt="Data Science" />
-<br>Data Science
-</td>
-</tr>
-</table>
+👋 Hi all, I'm **Yash** — a tech girl who loves to code 💻✨
+
+- 🔭 Building projects and sharpening my skills every day
+- 🌱 Exploring **Web Development**, **Python** and **Data Science**
+- 🧩 Solving problems on **LeetCode**
+- 🤝 Always open to collaborate and learn
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="30" height="30" />  Featured Projects 🚀
+## 🛠️ Skills & Tools
 
- 1. [To-Do App](https://yashwanthiga-g.github.io/To-do-app/)
- 2. [CardioVascular-DiseasePrediction](https://yashwanthiga.pythonanywhere.com/)
- 3. [DiamondPricePrediction](https://diamondpriceprediction-cwh9.onrender.com/)
- 4. [TicTacToeGame](https://tic-tac-toe-game-rose-alpha.vercel.app/)
- 5. [SnakeGame](https://snakegame-vert-six.vercel.app/)
- 6. [Skycast](https://skycast-iuds.vercel.app/)
- 7. [Library Book Borrowing](https://librarybookborrowingsystem-uufm.onrender.com/)
+<div align="center">
 
+<img src="https://skillicons.dev/icons?i=html,css,js,cpp,python,java,linux,vscode,git,github&theme=light" alt="Skills" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+| Project | Description | Live Demo |
+|:--|:--|:--:|
+| ✅ **To-Do App** | Simple and clean task manager | [🔗 Open](https://yashwanthiga-g.github.io/To-do-app/) |
+| ❤️ **CardioVascular Disease Prediction** | ML model predicting heart disease risk | [🔗 Open](https://yashwanthiga.pythonanywhere.com/) |
+| 💎 **Diamond Price Prediction** | ML-based diamond price estimator | [🔗 Open](https://diamondpriceprediction-cwh9.onrender.com/) |
+| ⭕ **Tic Tac Toe Game** | Classic two-player game | [🔗 Open](https://tic-tac-toe-game-rose-alpha.vercel.app/) |
+| 🐍 **Snake Game** | Retro snake game in the browser | [🔗 Open](https://snakegame-vert-six.vercel.app/) |
+| ⛅ **Skycast** | Weather forecast web app | [🔗 Open](https://skycast-iuds.vercel.app/) |
+| 📚 **Library Book Borrowing** | Library management system | [🔗 Open](https://librarybookborrowingsystem-uufm.onrender.com/) |
+
+</div>
 
 ---
 
 ## 🌐 My Portfolio
 
-✨ Explore my projects and work here:🔗 [CLICKME!](https://my-portfolio-olive-nine-83.vercel.app/)
+<div align="center">
 
----
- 
-##  💌 Connect with Me
+<a href="https://my-portfolio-olive-nine-83.vercel.app/">
+  <img src="https://img.shields.io/badge/✨_Visit_My_Portfolio-Click_Here-ec4899?style=for-the-badge" alt="Portfolio" />
+</a>
 
-<table>
-  <tr>
-    <td align="center">
-      <!-- LinkedIn box -->
-      <a href="https://www.linkedin.com/in/yashwanthiga/" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-      </a>
-    </td>
-    <td align="center">
-      <!-- Email box -->
-      <a href="mailto:yashwanthiga@gmail.com">
-        <img src="https://img.shields.io/badge/Email-Send-red?style=for-the-badge&logo=gmail" alt="Email" />
-      </a>
-    </td>
-    <td align="center">
-      <!-- LeetCode box -->
-      <a href="https://leetcode.com/u/H6otcnSF3R/" target="_blank">
-        <img src="https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge&logo=leetcode" alt="LeetCode" />
-      </a>
-    </td>
-  </tr>
-</table>
+</div>
 
 ---
 
+## 📊 GitHub Stats
 
- ## ✨ Quote of the Day
- 
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YASHWANTHIGA-G&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YASHWANTHIGA-G&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+
+</div>
+
+---
+
+## 💌 Connect with Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/yashwanthiga/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:yashwanthiga@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Send-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://leetcode.com/u/H6otcnSF3R/" target="_blank">
+  <img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
+
+</div>
+
+---
+
+## ✨ Quote of the Day
+
+<div align="center">
+
 ![Quote](https://quotes-github-readme.vercel.app/api?quote=Dream%20is%20not%20that%20which%20you%20see%20while%20sleeping%20it%20is%20something%20that%20does%20not%20let%20you%20sleep.&author=A.P.J.%20Abdul%20Kalam&type=horizontal&theme=radical)
 
-
-
-<!-- 🌊 Bottom Wave -->
-<svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
-  <path fill="#fbcfe8" d="M0,160L48,170C96,180,192,200,288,213.3C384,227,480,245,576,240C672,235,768,205,864,186.7C960,168,1056,160,1152,170.7C1248,181,1344,203,1392,213.3L1440,224L1440,320L0,320Z"></path>
-</svg>
+</div>
 
 ---
 
@@ -133,8 +112,11 @@ Building up projects and sharpening skills every day
   </picture>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<!-- ===================== FOOTER ===================== -->
+<div align="center">
 
-<!-- TYPING ANIMATION -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=900&lines=✨+Thanks+for+visiting+my+profile!;⭐+If+you+like+my+work,+star+my+repository!;💜+Made+with+love+by+Yash+🚀)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=2563EB&center=true&vCenter=true&width=1000&lines=✨+Thanks+for+visiting+my+profile!;+If+you+like+my+work,+don't+forget+to+⭐+my+repository!;💜+BY+Yash!+🚀)](https://git.io/typing-svg)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=120&section=footer" width="100%" alt="Footer" />
+
+</div>
