@@ -27,7 +27,7 @@
 **🚀 &nbsp;Who Am I?**
 
 Hey there! I'm **Yash**, a passionate **Developer** and **Problem Solver** from India
-
+- 🎓 B.Tech Information Technology @Easwari Engineering College (2025–2029)
 - 💻 **Web Developer** - Building clean and useful projects
 - 🧠 **ML Explorer** - Working on prediction models with Python
 - 🌱 **Always Learning** - Sharpening my skills every day
