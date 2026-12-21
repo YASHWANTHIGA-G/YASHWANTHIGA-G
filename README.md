@@ -22,7 +22,7 @@
 
 <img align="right" width="260" src="coding.gif" alt="Coding gif" />
 
-### 🚀 Who Am I?
+## 🚀 Who Am I?
 
 Hey there! I'm **Yash**, a passionate **Developer** and **Problem Solver** from India
 
