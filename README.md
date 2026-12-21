@@ -20,9 +20,11 @@
 <tr>
 <td width="1000">
 
-<img align="right" width="260" src="coding.gif" alt="Coding gif" />
+<img align="right" width="300" src="coding.gif" alt="Girl coding" />
 
-## 🚀 Who Am I?
+<br/>
+
+**🚀 &nbsp;Who Am I?**
 
 Hey there! I'm **Yash**, a passionate **Developer** and **Problem Solver** from India
 
