@@ -89,12 +89,10 @@ Hey there! I'm **Yash**, a passionate **Developer** and **Problem Solver** from 
 
 ## 📊 GitHub Stats
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YASHWANTHIGA-G&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YASHWANTHIGA-G&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-
-</div>
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" alt="Top Languages" />
+</p>
 
 ---
 
